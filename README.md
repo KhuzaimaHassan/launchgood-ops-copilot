@@ -177,9 +177,12 @@ These captures illustrate interface layouts and captured states. Some case pages
 
 ## Engineering references
 
-- [Documentation index](docs/README.md)
-- [Product requirements](docs/product/requirements.md) and [decision log](docs/product/decision-log.md)
-- [Architecture](docs/architecture/architecture.md) and [workflow design](docs/architecture/ai-workflow.md)
-- [Retrieval design](docs/architecture/rag-design.md) and [evaluation notes](docs/ai/evaluation.md)
-- [Development setup](docs/development/setup.md) and [deployment guide](docs/deployment/deployment-guide.md)
-- [Synthetic dataset](docs/data/synthetic-dataset.md) and [failure cases](docs/testing/failure-cases.md)
+Comprehensive engineering documentation is available under [`docs/`](docs/README.md):
+
+- **Product ([`docs/product/`](docs/product/README.md)):** [`PRD.md`](docs/product/PRD.md), [`requirements.md`](docs/product/requirements.md), [`user-flows.md`](docs/product/user-flows.md), [`decision-log.md`](docs/product/decision-log.md) (D-001 through D-009)
+- **Architecture ([`docs/architecture/`](docs/architecture/README.md)):** [`architecture.md`](docs/architecture/architecture.md), [`system-design.md`](docs/architecture/system-design.md), [`ai-workflow.md`](docs/architecture/ai-workflow.md), [`rag-design.md`](docs/architecture/rag-design.md), [`data-model.md`](docs/architecture/data-model.md), and ADRs ([`ADR-001`](docs/architecture/adr/ADR-001-architecture-style.md), [`ADR-002`](docs/architecture/adr/ADR-002-agent-orchestration.md), [`ADR-003`](docs/architecture/adr/ADR-003-rag-storage.md), [`ADR-004`](docs/architecture/adr/ADR-004-llm-strategy.md), [`ADR-005`](docs/architecture/adr/ADR-005-deployment-strategy.md))
+- **AI & Evaluation ([`docs/ai/`](docs/ai/README.md)):** [`evaluation.md`](docs/ai/evaluation.md), [`model-strategy.md`](docs/ai/model-strategy.md), [`prompts-and-schemas.md`](docs/ai/prompts-and-schemas.md)
+- **Data & Knowledge Base ([`docs/data/`](docs/data/README.md)):** [`data-contracts.md`](docs/data/data-contracts.md), [`policy-knowledge-base.md`](docs/data/policy-knowledge-base.md), [`synthetic-dataset.md`](docs/data/synthetic-dataset.md)
+- **Development ([`docs/development/`](docs/development/README.md)):** [`setup.md`](docs/development/setup.md), [`implementation-plan.md`](docs/development/implementation-plan.md), [`coding-standards.md`](docs/development/coding-standards.md)
+- **Testing & QA ([`docs/testing/`](docs/testing/README.md)):** [`test-strategy.md`](docs/testing/test-strategy.md), [`acceptance-matrix.md`](docs/testing/acceptance-matrix.md), [`failure-cases.md`](docs/testing/failure-cases.md)
+- **Deployment & Operations ([`docs/deployment/`](docs/deployment/README.md)):** [`deployment-guide.md`](docs/deployment/deployment-guide.md), [`configuration.md`](docs/deployment/configuration.md), [`operations.md`](docs/deployment/operations.md), [`health-check.md`](docs/deployment/health-check.md), [`demo-checklist.md`](docs/deployment/demo-checklist.md)
